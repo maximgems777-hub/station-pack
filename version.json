@@ -1,5 +1,5 @@
 {
-  "latest_version": "2.0.5",
+  "latest_version": "2.0.6",
   "download_url": "https://github.com/maximgems777-hub/station-pack/releases/download/v1.1.4/RuaWestLauncher.exe",
-  "news": "Добавлен фон для лаунчера."
+  "news": "Исправлен баг с фоном лаунчера."
 }
