@@ -1,5 +1,5 @@
 {
   "rewrites": [
-    { "source": "/:path*", "destination": "https://hlhkacgxmpxcfienoju.supabase.co/:path*" }
+    { "source": "/:path*", "destination": "https://hllhkacgxmpxcfienoju.supabase.co/:path*" }
   ]
 }
